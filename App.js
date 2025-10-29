@@ -1,20 +1,43 @@
-import { StatusBar } from 'expo-status-bar';
-import { StyleSheet, Text, View } from 'react-native';
+import React, { useEffect, useState } from "react";
+import { NavigationContainer } from "@react-navigation/native";
+import { createStackNavigator } from "@react-navigation/stack";
+import AsyncStorage from "@react-native-async-storage/async-storage";
+
+import Register from "./screens/Register";
+import BookingDetail from "./screens/BookingDetail";
+import BookedSlots from "./screens/BookedSlots";
+import BottomTabs from "./navigator/BottomTabs";
+
+const Stack = createStackNavigator();
 
 export default function App() {
+  const [user, setUser] = useState(null);
+
+  useEffect(() => {
+    AsyncStorage.getItem("user").then((data) => {
+      if (data) setUser(JSON.parse(data));
+    });
+  }, []);
+
   return (
-    <View style={styles.container}>
-      <Text>Open up App.js to start working on your app!</Text>
-      <StatusBar style="auto" />
-    </View>
+    <NavigationContainer>
+      <Stack.Navigator screenOptions={{ headerShown: false }}>
+        {user ? (
+          <>
+            <Stack.Screen name="Main">
+              {() => <BottomTabs/>}
+            </Stack.Screen>   
+
+            <Stack.Screen name="BookingDetail" component={BookingDetail} />
+
+            <Stack.Screen name="BookedSlots" component={BookedSlots} />
+          </>
+        ) : (
+          <Stack.Screen name="Register">
+            {(props) => <Register {...props} setUser={setUser} />}
+          </Stack.Screen>
+        )}
+      </Stack.Navigator>
+    </NavigationContainer>
   );
 }
-
-const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-    backgroundColor: '#fff',
-    alignItems: 'center',
-    justifyContent: 'center',
-  },
-});

@@ -1,0 +1,188 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "username": "user1",
+      "password": "12345",
+      "token": "abc123xyz"
+    },
+    {
+      "id": "f9b0",
+      "username": "cas",
+      "password": "asc",
+      "token": "szrs0v4xm2"
+    },
+    {
+      "id": "cf43",
+      "username": "gfhdf",
+      "password": "dfgdgdx",
+      "token": "m783nsgjvvg"
+    },
+    {
+      "id": "4b91",
+      "username": "121323",
+      "password": "eqwea",
+      "token": "65fcqqn6sf9"
+    },
+    {
+      "id": "144a",
+      "username": "fesfsf",
+      "password": "fsdfsdf",
+      "token": "y7bu78dqsj9"
+    },
+    {
+      "id": "34fa",
+      "username": "qwe",
+      "password": "dasda",
+      "token": "b73bh1qignl"
+    }
+  ],
+  "places": [
+    {
+      "id": "1",
+      "name": "Barber Shop",
+      "category": "Soch olish",
+      "distanceKm": 2.5,
+      "avgWaitMin": 10,
+      "rating": 4.8,
+      "slots": [
+        "10:00",
+        "10:30",
+        "11:00"
+      ]
+    },
+    {
+      "id": "2",
+      "name": "Car Wash",
+      "category": "Avto yuvish",
+      "distanceKm": 5,
+      "avgWaitMin": 15,
+      "rating": 4.5,
+      "slots": [
+        "09:00",
+        "09:30",
+        "10:00"
+      ]
+    },
+    {
+      "id": "3",
+      "name": "Hair Salon",
+      "category": "Soch olish",
+      "distanceKm": 3,
+      "avgWaitMin": 12,
+      "rating": 4.7,
+      "slots": [
+        "10:00",
+        "10:45",
+        "11:30"
+      ]
+    },
+    {
+      "id": "4",
+      "name": "Nail Studio",
+      "category": "Manikyur/Pedikyur",
+      "distanceKm": 4.2,
+      "avgWaitMin": 20,
+      "rating": 4.6,
+      "slots": [
+        "09:30",
+        "10:15",
+        "11:00"
+      ]
+    },
+    {
+      "id": "5",
+      "name": "Coffee Shop",
+      "category": "Kafe",
+      "distanceKm": 1.8,
+      "avgWaitMin": 5,
+      "rating": 4.9,
+      "slots": [
+        "08:00",
+        "08:30",
+        "09:00"
+      ]
+    },
+    {
+      "id": "6",
+      "name": "Gym Center",
+      "category": "Sport zali",
+      "distanceKm": 6,
+      "avgWaitMin": 15,
+      "rating": 4.5,
+      "slots": [
+        "06:00",
+        "07:00",
+        "08:00"
+      ]
+    },
+    {
+      "id": "7",
+      "name": "Yoga Studio",
+      "category": "Sport zali",
+      "distanceKm": 3.5,
+      "avgWaitMin": 10,
+      "rating": 4.8,
+      "slots": [
+        "07:00",
+        "08:00",
+        "09:00"
+      ]
+    },
+    {
+      "id": "8",
+      "name": "Car Repair",
+      "category": "Avto ta’mirlash",
+      "distanceKm": 5.5,
+      "avgWaitMin": 25,
+      "rating": 4.4,
+      "slots": [
+        "09:00",
+        "10:00",
+        "11:00"
+      ]
+    }
+  ],
+  "bookings": [
+    {
+      "id": "7228",
+      "placeId": "1",
+      "userId": "some-user-id"
+    },
+    {
+      "id": "890a",
+      "placeId": "2",
+      "userId": "some-user-id"
+    },
+    {
+      "id": "7bdd",
+      "placeId": "2",
+      "userId": "some-user-id",
+      "slot": "09:30"
+    },
+    {
+      "id": "1232",
+      "placeId": "1",
+      "userId": "some-user-id",
+      "slot": "11:00"
+    },
+    {
+      "id": "a6c3",
+      "placeId": "1",
+      "userId": "some-user-id",
+      "slot": "11:00"
+    },
+    {
+      "id": "0049",
+      "placeId": "1",
+      "userId": "some-user-id",
+      "slot": "10:00"
+    },
+    {
+      "id": "e567",
+      "placeId": "8",
+      "userId": "some-user-id",
+      "slot": "11:00"
+    }
+  ]
+}
